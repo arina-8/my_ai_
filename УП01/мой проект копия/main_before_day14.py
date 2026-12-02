@@ -1,10 +1,12 @@
 import os
 from dotenv import load_dotenv
 from gigachat import GigaChat
+from prompts import SYSTEM_PROMPT
+from gigachat import GigaChat
 from gigachat.models import (
     ChatCompletionRequest, ChatMessage, ChatModelOptions,
 )
-from prompts import SYSTEM_PROMPT
+
 
 load_dotenv()
 
@@ -38,7 +40,6 @@ else:
         ],
         model_options=model_options
     )
-
     try:
         with GigaChat(
             credentials=os.getenv("GIGACHAT_CREDENTIALS"),
@@ -56,8 +57,6 @@ else:
 
 messages = [{"role": "system", "content": "Привет! Я помощник."}]
 
-from gigachat import GigaChat
-from prompts import SYSTEM_PROMPT
 
 messages = [{"role": "system", "content": SYSTEM_PROMPT}]
 

@@ -1,5 +1,5 @@
 #!/bin/sh
-'''exec' "/home/student/Рабочий стол/мой проект копия/venv/bin/python" "$0" "$@"
+'''exec' "/home/student/Загрузки/my_ai_-main/УП01/мой проект копия/venv/bin/python3" "$0" "$@"
 ' '''
 # -*- coding: utf-8 -*-
 import re

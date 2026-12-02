@@ -29,7 +29,7 @@ end
 # unset irrelevant variables
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV "/home/student/Рабочий стол/мой проект копия/venv"
+set -gx VIRTUAL_ENV "/home/student/Загрузки/my_ai_-main/УП01/мой проект копия/venv"
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/bin" $PATH
